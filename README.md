@@ -1,9 +1,7 @@
-# EVA TCG Live
+# Téléchargements Windows x64
 
-Téléchargements Windows et mises à jour signées pour EVA TCG Live.
+1. Télécharge le [ZIP d’installation](https://github.com/EishiLive/desktop-channel-7f3a/releases/download/v1.1.2/windows-x64.zip).
+2. Extrais son contenu et ouvre l’application.
+3. Pour les versions suivantes, utilise **Mise à jour → Installer et relancer**.
 
-1. Télécharge le [ZIP d’installation Windows x64](https://github.com/EishiLive/EvaTCG-Releases/releases/download/v1.1.2/EVA-TCG-Live-1.1.2-Windows-x64.zip).
-2. Extrais tous les fichiers, puis ouvre `EVA-TCG-Live.exe`.
-3. Dans l’application, clique sur **Mise à jour**, puis **Installer et relancer** lorsqu’une version est disponible.
-
-[Voir la dernière version publiée](https://github.com/EishiLive/EvaTCG-Releases/releases/latest)
+[Voir les versions disponibles](https://github.com/EishiLive/desktop-channel-7f3a/releases/latest)
